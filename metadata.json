@@ -1,0 +1,11 @@
+{
+  "name": "Your Token Name",
+  "symbol": "YTN",
+  "description": "Your token description here",
+  "image": "https://your-image-url.here",
+  "attributes": [
+    { "trait_type": "Creator", "value": "Your Name" },
+    { "trait_type": "Category", "value": "Your Category" },
+    { "trait_type": "Purpose", "value": "Your Purpose" }
+  ]
+}
